@@ -1,0 +1,2 @@
+- 10 second button OpenEVSE press to start WiFi AP to get WiFi config
+- HTTP update
